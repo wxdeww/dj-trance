@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf0e47612e91e544a85469e2aa8c4532, type: 3}
+  m_Name: Track_08
+  m_EditorClassIdentifier: Assembly-CSharp::TrackData
+  trackTitle: "\u0412\u0430\u043B\u0435\u043D\u0442\u0438\u043D\u0430"
+  artist: "\u041F\u043B\u0430\u0442\u0438\u043D\u0430"
+  coverArt: {fileID: -5747040690771386366, guid: 138fb23b110872d45b4397c1c23d6fc7, type: 3}
+  audioClip: {fileID: 8300000, guid: bc2c7932d0930ff489d5e39fa650dcf6, type: 3}
+  baseBpm: 141

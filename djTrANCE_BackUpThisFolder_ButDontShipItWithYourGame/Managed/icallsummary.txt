@@ -361,6 +361,7 @@ UnityEngine.AudioClip::get_samples_Injected
 UnityEngine.AudioClip::get_length_Injected
 UnityEngine.AudioClip::GetName_Injected
 UnityEngine.AudioClip::get_loadType_Injected
+UnityEngine.AudioListener::set_pause
 UnityEngine.AudioSettings::StartAudioOutput
 UnityEngine.AudioSettings::StopAudioOutput
 UnityEngine.AudioSettings::get_dspTime

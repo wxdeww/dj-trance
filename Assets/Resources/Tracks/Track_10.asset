@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf0e47612e91e544a85469e2aa8c4532, type: 3}
+  m_Name: Track_10
+  m_EditorClassIdentifier: Assembly-CSharp::TrackData
+  trackTitle: OFFICE SONG
+  artist: Kai Angel
+  coverArt: {fileID: 26786557166219478, guid: adeb18262ff3b50488437e89f2872e51, type: 3}
+  audioClip: {fileID: 8300000, guid: 5b5b956806e1a564a85de65ee925f6ae, type: 3}
+  baseBpm: 175
